@@ -7,7 +7,7 @@
 - [**MGD Website**](https://github.com/luthando-khumalo/mgd-website) - Full-stack operations platform with quoting, compliance, bid packs, and admin workflows.
 - [**Strivora**](https://github.com/luthando-khumalo/Strivora-WebApp) - Next.js evaluation platform with authentication, scoring, validation, and UiPath integration.
 - [**Khabzo General Services**](https://github.com/luthando-khumalo/Khabzo-General-Services-Website) - Multi-page company website and Node.js quote system.
-- [**NovaSport**](https://github.com/luthando-khumalo/novasport) - Soccer website built with JavaScript.
+
 
 ## Tech stack
 
